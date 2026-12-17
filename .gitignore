@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+
+# Build products
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage (unused here, kept for safety)
+Pods/
+Carthage/Build/
+
+# Misc
+*.moved-aside
+*.playground/
+timeline.xctimeline
+playground.xcworkspace
